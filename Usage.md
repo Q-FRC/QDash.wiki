@@ -71,7 +71,7 @@ After copying a widget, use Widget -> Paste or Ctrl+V to paste the widget in the
 #### Configuring Widgets
 Press the configure button on the right-click menu to access additional configuration options for the widget. These will vary depending on the type of widget, but are, for the most part, self-explanatory.
 
-![image](https://github.com/user-attachments/assets/10306a7b-5db6-4f4a-8dcc-79f37e6a8005 =250x)
+![image](https://github.com/user-attachments/assets/10306a7b-5db6-4f4a-8dcc-79f37e6a8005)
 
 #### Switch Widgets
 Some widgets offer the option to switch to a different display method; any common configurations will be copied, but other changes will be discarded.
