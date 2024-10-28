@@ -85,47 +85,6 @@ To open a file, use File -> Open (Ctrl+O). Opening or saving a file will add it 
 
 ![image](https://github.com/user-attachments/assets/7dd8efc1-7d02-407e-9498-f36d6f9b9033)
 
-Additionally, it's recommended that you configure the dashboard to open the most recently opened file at launch. This can be done via the Settings menu:
+Additionally, it's recommended that you configure the dashboard to open the most recently opened file at launch. This is set by default, but if you wish to turn it off, this can be changed via the settings menu:
 
 ![image](https://github.com/user-attachments/assets/e7e77c60-b288-497a-80b8-713e7548074c)
-
-<a name="themes"/>
-
-## Theming
-You can change the theme and accent of the dashboard via the Settings menu.
-
-### Theme
-Theme options are: light, dark, midnight.
-
-![image](https://github.com/user-attachments/assets/fead8f46-fad1-49e5-af3f-b7d60aa43197)
-
-Light:
-
-![image](https://github.com/user-attachments/assets/a89fc17e-4eb4-439e-9b8e-e3dd7b49e312)
-
-Dark:
-
-![image](https://github.com/user-attachments/assets/01199784-52f0-43bb-93e3-20be6ba9a2aa)
-
-Midnight:
-
-![image](https://github.com/user-attachments/assets/45d243a9-09a9-4e8d-b162-0f6155cc8ad1)
-
-### Accent
-Accent options are: red, blue, purple.
-
-![image](https://github.com/user-attachments/assets/04a1e00e-bfc1-4631-810f-a479c1d960bf)
-
-Red:
-
-![image](https://github.com/user-attachments/assets/1d40ade4-2323-45cc-8944-2ee8185b685a)
-
-Blue:
-
-![image](https://github.com/user-attachments/assets/c7540474-609d-4ce2-a4b3-58b6b83c2b89)
-
-Purple:
-
-![image](https://github.com/user-attachments/assets/531592eb-fe53-4dc6-a86f-a56bc219c02b)
-
-Changes to these settings are permanent and persist through closing.
