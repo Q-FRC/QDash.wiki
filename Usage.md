@@ -1,6 +1,6 @@
-When first opening QFRCDashboard, you will be greeted by a blank screen and a few buttons.
+When first opening QFRCDashboard, you will be greeted by instructions and a few buttons.
 
-![image](https://github.com/user-attachments/assets/a56983b0-3cf6-4c2f-bd61-7c78e82c3f18)
+![image](https://github.com/user-attachments/assets/a14c1ec7-e0a3-4288-8e8f-2bc2929b0aa7)
 
 To get started, connect to your robot WiFi. If you're running the Driver Station, QFRCDashboard should automatically connect to the robot. Otherwise, go to Settings -> Server Settings... (Shortcut: Ctrl+E). Input your roboRIO IP, or team number:
 
@@ -12,7 +12,7 @@ Table of Contents:
 - [Tabs](#tabs)
 - [Widgets](#widgets)
 - [File Management](#file)
-- [Theming](#themes)
+
 
 <a name="tabs"/>
 
