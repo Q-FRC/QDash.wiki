@@ -6,3 +6,4 @@ This wiki hosts installation instructions, alongside basic usage guides to help 
 - [Usage](https://github.com/Q-FRC/Dashboard/wiki/Usage)
 - [Theming](https://github.com/Q-FRC/Dashboard/wiki/Theming)
 - [QFRCLib](https://github.com/Q-FRC/Dashboard/wiki/QFRCLib)
+- [Remote Layouts](https://github.com/Q-FRC/Dashboard/wiki/Remote-Layouts)
