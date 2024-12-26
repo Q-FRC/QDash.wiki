@@ -55,7 +55,7 @@ Right-click on the widget to access additional options:
 - Configure, to configure the widget
 - Switch Widget, to change the widget's type (if applicable)
 
-![image](https://github.com/user-attachments/assets/5224ca19-3212-4824-9407-1cb71700bb9f)
+![image](https://github.com/user-attachments/assets/60c47ee0-c80b-4873-a408-f8c3252ea16c)
 
 #### Copy & Paste
 After copying a widget, use Widget -> Paste or Ctrl+V to paste the widget in the same or a different tab. All changes made to the widget will be transferred over.
@@ -65,7 +65,7 @@ After copying a widget, use Widget -> Paste or Ctrl+V to paste the widget in the
 #### Configuring Widgets
 Press the configure button on the right-click menu to access additional configuration options for the widget. These will vary depending on the type of widget, but are, for the most part, self-explanatory.
 
-![image](https://github.com/user-attachments/assets/10306a7b-5db6-4f4a-8dcc-79f37e6a8005)
+![image](https://github.com/user-attachments/assets/7b9bc01f-027e-498c-93e1-bf39f70c8f84)
 
 #### Switch Widgets
 Some widgets offer the option to switch to a different display method; any common configurations will be copied, but other changes will be discarded.
@@ -77,8 +77,8 @@ You can save your tabs at any time via File -> Save (Ctrl+S) or File -> Save As 
 
 To open a file, use File -> Open (Ctrl+O). Opening or saving a file will add it to the Recent Files list, where you can choose to open any recent files.
 
-![image](https://github.com/user-attachments/assets/7dd8efc1-7d02-407e-9498-f36d6f9b9033)
+![image](https://github.com/user-attachments/assets/5a24aacd-e680-4130-8a7b-b67dbe0b6a70)
 
-Additionally, it's recommended that you configure the dashboard to open the most recently opened file at launch. This is set by default, but if you wish to turn it off, this can be changed via the settings menu:
+Additionally, it's recommended that you configure the dashboard to open the most recently opened file at launch. This is set by default, but if you wish to turn it off, this can be changed via the settings menu, in the "Miscellaneous" tab:
 
-![image](https://github.com/user-attachments/assets/e7e77c60-b288-497a-80b8-713e7548074c)
+![image](https://github.com/user-attachments/assets/f86accde-ff22-42b4-8ce0-25924b783a3e)
