@@ -69,6 +69,10 @@ Additionally, select from one of the available QML Accent options. This affects 
 
 ![image](https://github.com/user-attachments/assets/8e8647b7-6e2b-4243-a6a7-ed29178fb6e6)
 
+The accent colors are as follows:
+
+![image](https://github.com/user-attachments/assets/489e6851-612b-4d41-805a-3872617eb0f6)
+
 Press "OK" to save, and your accent will now be available for selection.
 
 ![image](https://github.com/user-attachments/assets/8da3de1f-9a67-47ab-b912-bf6b8b978171)
