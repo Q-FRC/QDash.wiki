@@ -43,3 +43,10 @@ QFRCLib.setErrorHistoryLength(10);
 ```
 
 ![image](https://github.com/user-attachments/assets/c793b030-bdb4-44bc-a42c-7681351ff11f)
+
+## Miscellaneous
+You can start the web server used for [Remote Layouts](https://github.com/Q-FRC/Dashboard/wiki/Remote-Layouts) via `startWebServer`:
+
+```java
+QFRCLib.startWebServer();
+```
