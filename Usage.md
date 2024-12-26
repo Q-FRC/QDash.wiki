@@ -1,12 +1,10 @@
 When first opening QFRCDashboard, you will be greeted by instructions and a few buttons.
 
-![image](https://github.com/user-attachments/assets/a14c1ec7-e0a3-4288-8e8f-2bc2929b0aa7)
+![image](https://github.com/user-attachments/assets/2c3a502f-8b67-4cc2-982e-5480323a4fcc)
 
-To get started, connect to your robot WiFi. If you're running the Driver Station, QFRCDashboard should automatically connect to the robot. Otherwise, go to Settings -> Server Settings... (Shortcut: Ctrl+E). Input your roboRIO IP, or team number:
+To get started, connect to your robot WiFi. Go to the Settings menu (Ctrl+Comma), and input your team number or roboRIO IP address. Select your connection mode (team #, IP address, DS) and press "OK". If your computer is running the driver station, selecting the "Driver Station" mode will automatically connect you to the robot.
 
-![image](https://github.com/user-attachments/assets/f53350b1-aa12-4916-9e18-2044e8cf1bb6)
-
-Then hit OK. You should now be connected.
+![image](https://github.com/user-attachments/assets/81af5367-9afd-4797-ac7d-146af6af826c)
 
 Table of Contents:
 - [Tabs](#tabs)
@@ -19,19 +17,15 @@ Table of Contents:
 ## Tabs
 Begin by creating a new tab: Tab -> New Tab, or Ctrl+T. Enter your desired name and press OK.
 
-![image](https://github.com/user-attachments/assets/8a7cf85b-a409-4b3a-ba01-38a88d104b84)
+![image](https://github.com/user-attachments/assets/ea232e03-611d-481f-af9a-8d548ddb6a30)
 
-Tabs are, by default, 3 rows by 5 columns. You can change this via Tab -> Tab Size (Ctrl+R).
+Tabs are, by default, 3 rows by 5 columns. You can change this and the tab's name via Tab -> Configure Tab (Ctrl+R)
 
-![image](https://github.com/user-attachments/assets/d4656d7e-4936-4d91-8a5a-dda2e8aa54dd)
-
-You can rename the tab via Tab -> Rename Tab (Ctrl+N).
-
-![image](https://github.com/user-attachments/assets/a78cf4ce-462b-4968-84bb-4056f61c0109)
+![image](https://github.com/user-attachments/assets/e9acc8d3-999f-4b19-8ed5-2615f676ec4d)
 
 Finally, you can close the tab via Tab -> Close Tab or Ctrl+W.
 
-![image](https://github.com/user-attachments/assets/9f951520-e6a2-48a6-8cd3-be6c26c73a70)
+![image](https://github.com/user-attachments/assets/5f62a0e2-f74b-4d2f-850e-83ad9ee15f11)
 
 <a name="widgets"/>
 
