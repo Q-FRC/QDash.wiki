@@ -1,11 +1,11 @@
 
 ## Theming
-You can change the theme and accent of the dashboard via the Settings menu.
+You can change the theme and accent of the dashboard via the Settings menu, in the Appearance tab.
 
 ### Theme
 Theme options are: light, dark, midnight.
 
-![image](https://github.com/user-attachments/assets/fead8f46-fad1-49e5-af3f-b7d60aa43197)
+![image](https://github.com/user-attachments/assets/8372c10a-af6b-4d71-939c-9ec36d37497a)
 
 Light:
 
@@ -21,7 +21,8 @@ Midnight:
 
 ### Accent
 The accents can be changed as well.
-![image](https://github.com/user-attachments/assets/04a1e00e-bfc1-4631-810f-a479c1d960bf)
+
+![image](https://github.com/user-attachments/assets/50714ae1-89e4-492a-b447-0e8804c13f81)
 
 Examples:
 
@@ -40,37 +41,41 @@ Purple:
 Changes to these settings are permanent and persist through closing.
 
 ## Custom Accents
-The custom accents menu allows you to add your own accents or modify the existing ones.
+The custom accents section allows you to add your own accents or modify the existing ones.
 
-![image](https://github.com/user-attachments/assets/35694d9e-e9ca-4548-8d4b-2818aa11e4c5)
+![image](https://github.com/user-attachments/assets/3c3404c4-fe7d-4ca3-bd19-4d9180643f67)
 
-Selecting "Edit Accents..." will bring you to a screen where you can add, remove, or modify accents.
+Selecting "Edit" will bring you to a screen where you can add, remove, or modify accents.
 
-![image](https://github.com/user-attachments/assets/0392e3fd-67b6-45d4-b1bb-cc1910cd0cf5)
+![image](https://github.com/user-attachments/assets/e6dbe56a-6705-49a2-b6ce-b45ac1b153dc)
 
 To add an accent option, use the "add" button to add a blank accent.
 
-![image](https://github.com/user-attachments/assets/897dce67-e684-42e2-ba0d-30543b72ce30)
+![image](https://github.com/user-attachments/assets/de92d2e0-b37c-4951-8453-7455cec79016)
 
-Then, you can modify the name:
+Then, you can modify the name (lowercase is REQUIRED!):
 
-![image](https://github.com/user-attachments/assets/4cd4f577-0d14-4b88-a434-f2fc1a8899a0)
+![image](https://github.com/user-attachments/assets/cb795dce-89be-41c6-addb-275fbc8b2ddd)
 
 And use the "Pick Color" button to select a color:
 
-![image](https://github.com/user-attachments/assets/07c353b9-95f0-439f-b948-9bb166b44614)
+![image](https://github.com/user-attachments/assets/d0bc4c77-f0b9-43e4-b163-d6da579a8bb8)
 
 Which will then push your selected color to the clipboard, allowing you to paste that color into the "Accent" (used for widgets) or "Tab" (used for tabs) fields.
 
-![image](https://github.com/user-attachments/assets/a4a75ba9-2268-4f27-8895-ec8ba05bbef7)
+![image](https://github.com/user-attachments/assets/d9b60c51-e18f-492a-bdd2-b518c113c74f)
+
+Additionally, select from one of the available QML Accent options. This affects various UI elements, including checkboxes, inputs, menus, etc:
+
+![image](https://github.com/user-attachments/assets/8e8647b7-6e2b-4243-a6a7-ed29178fb6e6)
 
 Press "OK" to save, and your accent will now be available for selection.
 
-![image](https://github.com/user-attachments/assets/d15c8c46-5f99-47eb-8e50-1bccad732bea)
+![image](https://github.com/user-attachments/assets/8da3de1f-9a67-47ab-b912-bf6b8b978171)
 
 ### Import/Export
 You can export your custom accents via the "Export Accents..." button. This will bring up a dialog to select where to save it.
 
-![image](https://github.com/user-attachments/assets/b2a9c329-3817-40dc-9a81-b1b9b2911e4f)
+![image](https://github.com/user-attachments/assets/a89b47b0-2230-484a-aae0-6a5ab9faa84f)
 
 You can then use the "Import Accents..." button on another computer and select your exported accents file so that another computer or your friends can access your custom accents.
