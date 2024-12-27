@@ -4,7 +4,7 @@ When first opening QFRCDashboard, you will be greeted by instructions and a few 
 
 To get started, connect to your robot WiFi. Go to the Settings menu (Ctrl+Comma), and input your team number or roboRIO IP address. Select your connection mode (team #, IP address, DS) and press "OK". If your computer is running the driver station, selecting the "Driver Station" mode will automatically connect you to the robot.
 
-![image](https://github.com/user-attachments/assets/81af5367-9afd-4797-ac7d-146af6af826c)
+![image](https://github.com/user-attachments/assets/c81ecfb2-587d-4b53-9715-46c660692fd2)
 
 Table of Contents:
 - [Tabs](#tabs)
@@ -17,15 +17,15 @@ Table of Contents:
 ## Tabs
 Begin by creating a new tab: Tab -> New Tab, or Ctrl+T. Enter your desired name and press OK.
 
-![image](https://github.com/user-attachments/assets/ea232e03-611d-481f-af9a-8d548ddb6a30)
+![image](https://github.com/user-attachments/assets/296dba5c-7b2a-4c53-a66a-8486608506b2)
 
 Tabs are, by default, 3 rows by 5 columns. You can change this and the tab's name via Tab -> Configure Tab (Ctrl+R)
 
-![image](https://github.com/user-attachments/assets/e9acc8d3-999f-4b19-8ed5-2615f676ec4d)
+![image](https://github.com/user-attachments/assets/b9026aa0-4bca-4f08-823c-770c72e292d1)
 
 Finally, you can close the tab via Tab -> Close Tab or Ctrl+W.
 
-![image](https://github.com/user-attachments/assets/5f62a0e2-f74b-4d2f-850e-83ad9ee15f11)
+![image](https://github.com/user-attachments/assets/d6567a49-9e06-4cb3-bb93-5e1e4ad22ce7)
 
 <a name="widgets"/>
 
@@ -65,7 +65,7 @@ After copying a widget, use Widget -> Paste or Ctrl+V to paste the widget in the
 #### Configuring Widgets
 Press the configure button on the right-click menu to access additional configuration options for the widget. These will vary depending on the type of widget, but are, for the most part, self-explanatory.
 
-![image](https://github.com/user-attachments/assets/7b9bc01f-027e-498c-93e1-bf39f70c8f84)
+![image](https://github.com/user-attachments/assets/e8ef9123-b9c3-475b-b814-e8a3ef736941)
 
 #### Switch Widgets
 Some widgets offer the option to switch to a different display method; any common configurations will be copied, but other changes will be discarded.
@@ -81,4 +81,4 @@ To open a file, use File -> Open (Ctrl+O). Opening or saving a file will add it 
 
 Additionally, it's recommended that you configure the dashboard to open the most recently opened file at launch. This is set by default, but if you wish to turn it off, this can be changed via the settings menu, in the "Miscellaneous" tab:
 
-![image](https://github.com/user-attachments/assets/f86accde-ff22-42b4-8ce0-25924b783a3e)
+![image](https://github.com/user-attachments/assets/9cdf75cd-61d4-4452-9e21-f96367f30a23)
