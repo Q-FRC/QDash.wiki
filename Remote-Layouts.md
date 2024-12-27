@@ -22,7 +22,7 @@ Note that only layouts placed in the root deploy directory are accessible.
 ## Accessing Layouts
 First, connect to your robot, and then go to File -> Remote Layouts (Ctrl+L). This will open a dialog:
 
-![image](https://github.com/user-attachments/assets/5fd01a73-064e-4858-8df8-d661bb25e80a)
+![image](https://github.com/user-attachments/assets/88f379f7-6c5a-47aa-b924-7081871e459e)
 
 Double-click your desired layout (or click once and press OK). This will bring up a dialog to choose what to save it as:
 
