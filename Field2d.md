@@ -27,3 +27,4 @@ This will put the field object under `/SmartDashboard/Field2d`. Drag that widget
 - **Use Vertical Field**: Set to true to show the field vertically a la the driver's perspective.
 - **Mirror for Red**: Set to true to mirror the field when on the red alliance. This is useful for improving perspective.
 - **Field Type**: What field to use, e.g. 2025 or 2024.
+- **Topic**: What NetworkTables topic to use.
