@@ -1,0 +1,1 @@
+The Field2d widget displays your robot's position on the field.
