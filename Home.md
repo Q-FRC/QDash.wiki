@@ -8,3 +8,4 @@ This wiki hosts installation instructions, alongside basic usage guides to help 
 - [QFRCLib](https://github.com/Q-FRC/Dashboard/wiki/QFRCLib)
 - [Remote Layouts](https://github.com/Q-FRC/Dashboard/wiki/Remote-Layouts)
 - [Notifications](https://github.com/Q-FRC/Dashboard/wiki/Notifications)
+- [Widgets](https://github.com/Q-FRC/Dashboard/wiki/Widgets)
