@@ -1,0 +1,1 @@
+These pages document usage of certain widgets and their configurations.
