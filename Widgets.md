@@ -6,3 +6,4 @@ These pages document usage of certain widgets and their configurations.
 - [Reef Display](https://github.com/Q-FRC/Dashboard/wiki/Reef-Display)
 - [Progress Bar](https://github.com/Q-FRC/Dashboard/wiki/Progress-Bar)
 - [Number Display](https://github.com/Q-FRC/Dashboard/wiki/Number-Display)
+- [Match Time](https://github.com/Q-FRC/Dashboard/wiki/Match-Time)
