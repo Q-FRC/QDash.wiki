@@ -36,9 +36,15 @@ From here, you can install it to your system (`/usr/local`), or install it to a 
 <a name="mac"/>
 
 ## macOS
-macOS builds are provided via a `.app`. Download the macOS zip from the releases tab, and Safari should automatically extract it into an application. Move this to your Applications directory if desired.
+macOS builds are provided via a `.app`. Download the macOS zip from the releases tab, and Safari should automatically extract it into an application. If not using Safari, double-click the downloaded zip and macOS will automatically extract the application. Move this to your Applications directory if desired.
 
-Note that the application is unsigned; you may need to enter System Preferences -> Security & Privacy and allow the "untrusted" app to run.
+If you see a warning such as the following:
+
+![image](https://github.com/user-attachments/assets/521422ac-491e-4e3f-9d33-59ede36f4986)
+
+Then you will need to enter System Settings -> Privacy & Security -> Security, and "Open Anyway" where prompted for QFRCDashboard.
+
+![Screenshot 2025-02-19 at 9 26 32 PM](https://github.com/user-attachments/assets/cc3686f0-4f21-4bbf-a1d8-eff08c05fae4)
 
 <a name="win"/>
 
